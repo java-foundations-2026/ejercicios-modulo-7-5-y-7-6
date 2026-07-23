@@ -2,14 +2,15 @@ package modulo7_5_7_6_actividad03;
 
 public class Actividad03 {
   static class Prisoner {
-    int bookingNumber = 1;
+    public int bookingNumber = 1;
 
-    static void display() {
+    public void display() {
       System.out.println("Reserva: " + bookingNumber);
     }
   }
 
   public static void main(String[] args) {
-    Prisoner.display();
+	  Prisoner pr1 = new Prisoner();
+    pr1.display();
   }
 }
