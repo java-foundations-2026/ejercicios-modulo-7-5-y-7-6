@@ -5,7 +5,8 @@ public class Actividad03 {
     int bookingNumber = 1;
 
     static void display() {
-      System.out.println("Reserva: " + bookingNumber);
+      Prisoner p = new Prisoner();
+      System.out.println("Reserva: " + p.bookingNumber);
     }
   }
 

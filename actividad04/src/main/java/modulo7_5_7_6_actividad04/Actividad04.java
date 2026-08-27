@@ -12,6 +12,6 @@ public class Actividad04 {
   public static void main(String[] args) {
     Prisoner p01 = new Prisoner();
     Prisoner p02 = new Prisoner();
-    System.out.println("Prisioneros: " + p01.prisonerCount);
+    System.out.println("Prisioneros: " + Prisoner.prisonerCount);
   }
 }

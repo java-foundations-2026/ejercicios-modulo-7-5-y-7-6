@@ -11,6 +11,9 @@ public class Actividad02 {
 
   public static void main(String[] args) {
     Cell cell = new Cell();
+    System.out.println("Incorrect code");
+    cell.setIsOpen(false);
+    System.out.println("Abierta: " + cell.isOpen);
     cell.setIsOpen(true);
     System.out.println("Abierta: " + cell.isOpen);
   }

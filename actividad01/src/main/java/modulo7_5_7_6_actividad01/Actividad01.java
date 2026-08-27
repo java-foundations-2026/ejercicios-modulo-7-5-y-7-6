@@ -16,7 +16,7 @@ public class Actividad01 {
 
   public static void main(String[] args) {
     Cell cell = new Cell();
-    System.out.println("Celda: " + cell.name);
-    System.out.println("Abierta: " + cell.isOpen);
+    System.out.println("Celda: " + cell.getName());
+    System.out.println("Abierta: " + cell.getIsOpen());
   }
 }
